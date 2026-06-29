@@ -1,0 +1,15 @@
+vaults:
+  ominous:
+    material: DIAMOND_SPEAR
+    chance: 15.0
+  normal:
+    material: IRON_SPEAR
+    chance: 10.0
+
+chests:
+  - key: chests/bastion_
+    material: IRON_SPEAR
+    chance: 10.0
+  - key: chests/nether_bridge
+    material: IRON_SPEAR
+    chance: 8.0

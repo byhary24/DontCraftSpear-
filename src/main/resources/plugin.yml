@@ -1,0 +1,6 @@
+name: SpearVaultOverhaul
+version: 1.0.1
+main: ru.yourname.spearvaultoverhaul.SpearVaultOverhaul
+api-version: '1.21'
+author: YourName
+description: Removes spear crafting while preserving netherite smithing upgrades and adds spears to selected loot.
